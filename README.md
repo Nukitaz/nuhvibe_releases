@@ -146,7 +146,3 @@ Para reportar errores o sugerir mejoras, abre un [issue en GitHub](https://githu
 <p align="center">
   <sub>Hecho con Flutter para Android, Android TV, Windows y Linux.</sub>
 </p>
-
-## Star history
-
-[![Star History Chart](https://api.star-history.com/svg?repos=Nukitaz/nuhvibe_releases&type=Date&legend=top-left)](https://www.star-history.com/?repos=Nukitaz%2Fnuhvibe_releases&type=date&legend=top-left)
