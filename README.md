@@ -11,15 +11,15 @@
 </p>
 
 <p align="center">
-  <img alt="Flutter" src="[https://img.shields.io/badge/Built%20with-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white](https://img.shields.io/badge/Built%20with-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)">
-  <img alt="Android · Android TV · Windows · Linux" src="[https://img.shields.io/badge/Android%20%C2%B7%20TV%20%C2%B7%20Windows%20%C2%B7%20Linux-native-1ED760?style=flat-square](https://img.shields.io/badge/Android%20%C2%B7%20TV%20%C2%B7%20Windows%20%C2%B7%20Linux-native-1ED760?style=flat-square)">
-  <img alt="Version" src="[https://img.shields.io/badge/version-v1.0.9-1f1f1f?style=flat-square](https://img.shields.io/badge/version-v1.0.9-1f1f1f?style=flat-square)">
-  <img alt="Releases" src="[https://img.shields.io/github/v/release/Nukitaz/nuhvibe_releases?style=flat-square&color=1ED760&label=release](https://img.shields.io/github/v/release/Nukitaz/nuhvibe_releases?style=flat-square&color=1ED760&label=release)">
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
+  <img alt="Plataformas" src="https://img.shields.io/badge/Android%20%7C%20TV%20%7C%20Windows%20%7C%20Linux-1ED760?style=flat-square">
+  <img alt="Version" src="https://img.shields.io/badge/version-v1.0.9-1f1f1f?style=flat-square">
+  <img alt="Release" src="https://img.shields.io/github/v/release/Nukitaz/NuhVibe?style=flat-square&color=1ED760&label=release">
 </p>
 
 <p align="center">
-  <a href="[https://github.com/Nukitaz/nuhvibe_releases/releases/latest](https://github.com/Nukitaz/nuhvibe_releases/releases/latest)">
-    <img alt="Descargar última versión" src="[https://img.shields.io/badge/Descargar%20%C3%BAltima%20versi%C3%B3n-1ED760?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/Descargar%20%C3%BAltima%20versi%C3%B3n-1ED760?style=for-the-badge&logo=github&logoColor=black)" height="40">
+  <a href="https://github.com/Nukitaz/NuhVibe/releases/latest">
+    <img alt="Descargar ultima version" src="https://img.shields.io/badge/Descargar-Ultima%20Version-1ED760?style=for-the-badge&logo=github&logoColor=black" height="40">
   </a>
 </p>
 
@@ -39,7 +39,7 @@
 </p>
 
 > [!NOTE]
-> **Este repositorio aloja las versiones oficiales y descargas públicas de NuhVibe.** Para obtener la última versión con todas las mejoras y correcciones, visita la sección de [Releases](https://github.com/Nukitaz/nuhvibe_releases/releases/latest).
+> **Este repositorio aloja las versiones oficiales y descargas públicas de NuhVibe.** Para obtener la última versión con todas las mejoras y correcciones, visita la sección de [Releases](https://github.com/Nukitaz/NuhVibe/releases/latest).
 
 <br>
 
@@ -99,7 +99,7 @@
 
 ## Descargas
 
-Todas las compilaciones oficiales están disponibles en la sección de [Releases de GitHub](https://github.com/Nukitaz/nuhvibe_releases/releases/latest).
+Todas las compilaciones oficiales están disponibles en la sección de [Releases de GitHub](https://github.com/Nukitaz/NuhVibe/releases/latest).
 
 ### Android y Android TV
 
@@ -141,8 +141,12 @@ Al abrir la app, NuhVibe consulta el último release publicado en GitHub y desca
 ## Créditos y soporte
 
 Desarrollado por **Nukitaz**.
-Para reportar errores o sugerir mejoras, abre un [issue en GitHub](https://github.com/Nukitaz/nuhvibe_releases/issues).
+Para reportar errores o sugerir mejoras, abre un [issue en GitHub](https://github.com/Nukitaz/NuhVibe/issues).
 
 <p align="center">
   <sub>Hecho con Flutter para Android, Android TV, Windows y Linux.</sub>
 </p>
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=Nukitaz/NuhVibe&type=Date&legend=top-left)](https://www.star-history.com/?repos=Nukitaz%2FNuhVibe&type=date&legend=top-left)
